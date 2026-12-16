@@ -9,7 +9,7 @@ pipeline {
 
     environment {
         COMPOSE_PROJECT_NAME = 'financial-transaction-management-system'
-        COMPOSE_FILE = '/home/ubuntu/financial-transaction-management-system/docker-compose.yml'
+COMPOSE_FILE = '/home/ubuntu/financial-transaction-management-system/docker-compose.yml'
     }
 
     stages {
